@@ -1,0 +1,1 @@
+export const PRINTER_LIFESPAN_HOURS = 7500;

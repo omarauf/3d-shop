@@ -76,8 +76,8 @@ function RadioItem({ option, index, value, onBlur, isInvalid, disabled }: RadioI
       controlFirst
       horizontal
       classNames={{
-        wrapper: "w-fit",
         label: cn(disabled && "cursor-not-allowed text-muted-foreground"),
+        wrapper: "w-fit",
       }}
     >
       <RadioGroupItem

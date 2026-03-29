@@ -136,7 +136,7 @@ function Calculator() {
                     <span>Tooling</span>
                     <span className="text-primary">${toolsCost.toFixed(2)}</span>
                   </Label>
-                  <ScrollArea className="h-[200px] rounded-md border border-border/50 bg-background/30 p-2">
+                  <ScrollArea className="h-50 rounded-md border border-border/50 bg-background/30 p-2">
                     <div className="space-y-3">
                       {toolsData.map((tool) => (
                         <div key={tool.item} className="flex items-start space-x-2">
@@ -477,7 +477,7 @@ function Calculator() {
                         className="absolute inset-0 h-full w-full overflow-visible"
                         preserveAspectRatio="none"
                       >
-                        {/* Cost Line (starts high at Capex, slope goes up but visually flat compared to revenue) 
+                        {/* Cost Line (starts high at Capex, slope goes up but visually flat compared to revenue)
                             Start: 0 units, Y = Capex (rendered as top)
                             End: BE*2 units, Y = 2*BE Cost
                         */}

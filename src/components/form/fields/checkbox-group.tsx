@@ -110,8 +110,8 @@ function CheckboxItem({
       horizontal
       disabled={disabled}
       classNames={{
-        wrapper: className,
         label: cn("font-normal", disabled && "cursor-not-allowed text-muted-foreground"),
+        wrapper: className,
       }}
     >
       <Checkbox

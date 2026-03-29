@@ -28,6 +28,13 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             </Link>
             <nav className="flex items-center gap-6">
               <Link
+                to="/finance"
+                className="font-semibold text-sm uppercase tracking-widest underline-offset-4 hover:underline"
+                activeProps={{ className: "underline" }}
+              >
+                Finance
+              </Link>
+              <Link
                 to="/case-study"
                 className="font-semibold text-sm uppercase tracking-widest underline-offset-4 hover:underline"
                 activeProps={{ className: "underline" }}

@@ -11,7 +11,7 @@ function CaseStudy() {
       <header className="grid grid-cols-1 items-end gap-8 border-black border-b-2 px-6 py-16 md:grid-cols-12 md:py-24">
         <div className="md:col-span-8">
           <p className="mb-4 flex items-center gap-4 font-bold text-black text-sm uppercase tracking-widest">
-            <span className="inline-block h-[2px] w-8 bg-black"></span>
+            <span className="inline-block h-0.5 w-8 bg-black"></span>
             Startup Case Study
           </p>
           <h1 className="font-black text-6xl uppercase leading-[0.85] tracking-tighter md:text-8xl lg:text-9xl">
@@ -159,7 +159,7 @@ function CaseStudy() {
             </div>
           </Section>
 
-          <div className="flex-grow border-black border-t p-6 md:p-10">
+          <div className="grow border-black border-t p-6 md:p-10">
             <div className="mb-6 flex items-center gap-3">
               <span className="font-mono text-gray-500 text-xs">05</span>
               <h2 className="font-bold text-lg uppercase tracking-tighter">Content Strategy</h2>

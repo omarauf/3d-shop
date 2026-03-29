@@ -35,8 +35,8 @@ const multiSelectClassName = cn(
 
 const classNameTypes = {
   input: inputClassName,
-  select: selectClassName,
   multiSelect: multiSelectClassName,
+  select: selectClassName,
 };
 
 export function FormFloating({ children, id, label, classNames, loading, type }: FormBaseProps) {

@@ -28,8 +28,8 @@ export function TextareaField({
       id={id}
       classNames={{
         ...classNames,
-        wrapper: cn("group", classNames?.wrapper),
         label: cn("group-focus-within:text-secondary", classNames?.label),
+        wrapper: cn("group", classNames?.wrapper),
       }}
       {...props}
     >

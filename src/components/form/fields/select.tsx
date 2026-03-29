@@ -126,8 +126,8 @@ export function SelectField<T extends string | number = string>({
       id={id}
       classNames={{
         ...classNames,
-        wrapper: cn("group", classNames?.wrapper),
         label: cn("group-has-data-[state=open]:text-secondary", classNames?.label),
+        wrapper: cn("group", classNames?.wrapper),
       }}
       {...props}
     >

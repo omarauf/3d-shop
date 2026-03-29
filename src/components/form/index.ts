@@ -13,6 +13,7 @@ import { NumberField } from "./fields/number";
 import { PasswordField } from "./fields/password";
 import { RadioField } from "./fields/radio";
 import { SelectField } from "./fields/select";
+import { SliderField } from "./fields/slider";
 import { SliderRangeField } from "./fields/slider-range";
 import { TabsField } from "./fields/tab";
 import { TextareaField } from "./fields/textarea";
@@ -29,6 +30,7 @@ export const { useAppForm, withForm } = createFormHook({
     Password: PasswordField,
     Radio: RadioField,
     Select: SelectField,
+    Slider: SliderField,
     SliderRange: SliderRangeField,
     Tabs: TabsField,
     Textarea: TextareaField,
