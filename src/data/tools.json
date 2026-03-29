@@ -1,0 +1,212 @@
+[
+  {
+    "category": "Tier-1",
+    "image": "https://tr.farnell.com/productimages/large/en_GB/TL18381-40.jpg",
+    "item": "digital-calipers",
+    "price": 24.95,
+    "title": "Digital Calipers (0.01mm precision)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://pepetools.com/cdn/shop/files/9001090-09_01.jpg?v=1762462146&width=1208",
+    "item": "flush-cutters",
+    "price": 8.5,
+    "title": "Flush Cutters (Nippers)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://media.printables.com/media/prints/122894/images/1235834_2ada85c2-a7da-4392-8a08-2d4ada2c8299/thumbs/inside/1280x960/jpeg/img_8795.webp",
+    "item": "scraper-tool",
+    "price": 6.25,
+    "title": "Scraper Tool / Palette Knife"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://www.harborfreight.com/media/catalog/product/cache/95ddc68b3b409c753b895e31eaf85ef8/9/6/96416_W3.jpg",
+    "item": "hex-key-set",
+    "price": 12.99,
+    "title": "Hex Key / Allen Wrench Set (Metric, ball-end)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://www.realsimple.com/thmb/RlX-HTZVKLUqZyo-BMjwTeLVYRY=/fit-in/1500x2535/filters:no_upscale():max_bytes(150000):strip_icc()/rsp-product-oria-precision-screwdriver-kit-hwortock-018-c7a5a7c5efec42a199bd734641a591b8.jpg",
+    "item": "screwdriver-set",
+    "price": 18.4,
+    "title": "Screwdriver Set (Precision + Standard)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://artacademydirect.com/cdn/shop/products/self-healing-cutting-mat-968993_530x.jpg?v=1612957632",
+    "item": "cutting-mat",
+    "price": 15.75,
+    "title": "Work / Cutting Mat (self-healing)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmanTsSZbY7gczlyusx_lC4kmFgO4Jjs4x0A&s",
+    "item": "pliers-tweezers",
+    "price": 11.2,
+    "title": "Needle Nose Pliers & Tweezers"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://m.media-amazon.com/images/I/81F1w-Kiz9L._AC_UF894,1000_QL80_.jpg",
+    "item": "isopropyl-alcohol",
+    "price": 14.5,
+    "title": "Isopropyl Alcohol (90%+) + cleaning cloths"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://i5.walmartimages.com/seo/Uxcell-20pcs-3D-Printer-Nozzle-Cleaning-Needles-0-4mm-Stainless-Steel-Nozzles-Cleaner-Tool-3D-Printing-Nozzle-Cleaning-Kit-3D-Printers-Accessories_6d915213-6d87-45f1-abf6-d60d5515ec14.712ffb2351d97237bfe91aa58142d06f.jpeg",
+    "item": "nozzle-cleaning-kit",
+    "price": 7.99,
+    "title": "Nozzle Needle Cleaning Kit"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://m.media-amazon.com/images/I/7166kdabfhL.jpg",
+    "item": "spare-nozzles",
+    "price": 9.3,
+    "title": "Spare Nozzles (0.4mm, 0.6mm at minimum)"
+  },
+  {
+    "category": "Tier-1",
+    "image": "https://i5.walmartimages.com/asr/5e4b04d0-9c58-4b33-b9f6-d647c6183aec.b10a9600389100f3f4651f6cfb8a7f09.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+    "item": "bed-adhesive",
+    "price": 10.5,
+    "title": "Printer Glue / Bed Adhesive"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://tr.farnell.com/productimages/large/en_GB/SD0111406-40.jpg",
+    "item": "soldering-iron",
+    "price": 45.0,
+    "title": "Soldering Iron (with heat-set insert tips)"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://www.hta3d.com/image/cache/catalog/componentes/tornilleria/Insertos/Inserto-M3-02-550x550.jpg",
+    "item": "brass-inserts",
+    "price": 13.25,
+    "title": "Brass Threaded Inserts (M3 mainly)"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://hototools.com/cdn/shop/files/Electric_Precision_Screwdriver_ADV_main.png?v=1763586841&width=2048",
+    "item": "electric-screwdriver",
+    "price": 32.99,
+    "title": "Electric Screwdriver"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://www.alcolin.com/wp-content/uploads/2022/08/Alcolin_Super_Glue.jpg",
+    "item": "super-glue",
+    "price": 5.45,
+    "title": "Super Glue (Cyanoacrylate)"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://alcobrametals.com/wp-content/uploads/2020/08/Deburring-tool-single.jpg",
+    "item": "deburring-tool",
+    "price": 11.8,
+    "title": "Deburring Tool"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://m.media-amazon.com/images/I/71k+Ng7LhFL._AC_UF1000,1000_QL80_.jpg",
+    "item": "xacto-knife",
+    "price": 16.5,
+    "title": "X-Acto Knife / Precision Knife Set"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SfsApMYu0j5rYoSdvxFiUOwbRaNvO8fOtw&s",
+    "item": "wire-brush",
+    "price": 4.2,
+    "title": "Wire Brush (for nozzle cleaning)"
+  },
+  {
+    "category": "Tier-2",
+    "image": "https://m.media-amazon.com/images/I/71K6pL2zB0L._AC_SL1500_.jpg",
+    "item": "replacement-parts-kit",
+    "price": 28.0,
+    "title": "3D Printer Replacement Parts Kit"
+  },
+  {
+    "category": "Tier-3",
+    "image": "https://www.gadsby.co.uk/uploads/products/_w1800/PA099_new.jpg?v=1696242171",
+    "item": "heat-gun",
+    "price": 38.5,
+    "title": "Heat Gun"
+  },
+  {
+    "category": "Tier-3",
+    "image": "https://m.media-amazon.com/images/I/61FXukIV1xL._AC_UF894,1000_QL80_.jpg",
+    "item": "sandpaper-set",
+    "price": 14.99,
+    "title": "Sandpaper Set (120 to 1000+ grit)"
+  },
+  {
+    "category": "Tier-3",
+    "image": "https://i.ebayimg.com/images/g/BiEAAOSwgZ5iDv0l/s-l1200.jpg",
+    "item": "torch-gun",
+    "price": 19.95,
+    "title": "Torch Gun (small butane torch)"
+  },
+  {
+    "category": "Tier-3",
+    "image": "https://m.media-amazon.com/images/I/71BPlebG9xL.jpg",
+    "item": "files-set",
+    "price": 22.3,
+    "title": "Files Set (metal + needle files)"
+  },
+  {
+    "category": "Tier-4",
+    "image": "https://onlyscrews.in/cdn/shop/files/InsertionTool_31.png?v=1754590802&width=533",
+    "item": "magnets",
+    "price": 12.0,
+    "title": "Magnet inserts (Neodymium)"
+  },
+  {
+    "category": "Tier-4",
+    "image": "https://m.media-amazon.com/images/I/51kYcU-uecL._AC_UF1000,1000_QL80_.jpg",
+    "item": "clamps",
+    "price": 17.85,
+    "title": "Clamps (small + medium)"
+  },
+  {
+    "category": "Tier-4",
+    "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/rotary-tool/m/h/y/style-mini-dremel-rotary-tool-kit-with-163-pcs-accessories-original-imah87fgz9qqpdzt.jpeg?q=90",
+    "item": "rotary-tool",
+    "price": 55.0,
+    "title": "Rotary Tool (Dremel style)"
+  },
+  {
+    "category": "Tier-4",
+    "image": "https://knowhow.distrelec.com/wp-content/uploads/2021/06/iStock-1353277222.jpg",
+    "item": "ultrasonic-cleaner",
+    "price": 89.99,
+    "title": "Ultrasonic Cleaner"
+  },
+  {
+    "category": "Equipment-Production",
+    "image": "https://3dcentral.com.au/cdn/shop/files/P2S_bambulab_australia.png?v=1760346005&width=5008",
+    "item": "bambu-lab-p2s",
+    "price": 949.0,
+    "title": "Bambu Lab P2S Combo"
+  },
+  {
+    "category": "Equipment-Production",
+    "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2025/02/filamentboxen01.jpg?w=1600&h=900&fit=crop",
+    "item": "filament-storage",
+    "price": 45.6,
+    "title": "Filament Dry Box / Storage"
+  },
+  {
+    "category": "Studio-Setup",
+    "image": "https://m.media-amazon.com/images/I/61w+SV7x8+L.jpg",
+    "item": "overhead-rig",
+    "price": 120.0,
+    "title": "Overhead Camera Rig"
+  }
+]

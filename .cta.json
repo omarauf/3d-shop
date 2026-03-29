@@ -1,16 +1,12 @@
 {
-  "projectName": "start-app",
-  "mode": "file-router",
-  "typescript": true,
-  "tailwind": true,
-  "packageManager": "pnpm",
   "addOnOptions": {},
-  "git": true,
-  "version": 1,
+  "chosenAddOns": ["nitro", "start"],
   "framework": "react-cra",
-  "chosenAddOns": [
-    "eslint",
-    "nitro",
-    "start"
-  ]
+  "git": true,
+  "mode": "file-router",
+  "packageManager": "pnpm",
+  "projectName": "start-app",
+  "tailwind": true,
+  "typescript": true,
+  "version": 1
 }
